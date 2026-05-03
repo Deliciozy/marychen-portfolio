@@ -68,5 +68,5 @@ npm install
 
 ## 👩‍💻 Author
 
-Mary (Jinjayeon)
+Mary
 
